@@ -1,0 +1,8 @@
+Metadata-Version: 2.4
+Name: sentinel-ai-scanner
+Version: 1.0
+Requires-Dist: requests
+Requires-Dist: colorama
+Requires-Dist: scikit-learn
+Requires-Dist: numpy
+Dynamic: requires-dist
