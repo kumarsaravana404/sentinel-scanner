@@ -1,14 +1,16 @@
-# AI Security Scanner
+# SentinelAI Security Scanner
 
-A Python-based cybersecurity tool designed to analyze
-network security risks and identify vulnerabilities.
+SentinelAI is a Python-based cybersecurity scanning tool.
 
 Features:
-- Multithreaded port scanning
+- Port scanning
 - Banner grabbing
-- OS detection
-- Vulnerability analysis
+- Threat intelligence lookup
+- AI anomaly detection
+- Subdomain discovery
 
-Goal:
-Build an AI-assisted cybersecurity platform
-for improving digital safety.
+Usage:
+
+sentinel scan example.com
+sentinel recon example.com
+sentinel intel example.com
